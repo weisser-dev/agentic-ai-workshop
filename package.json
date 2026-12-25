@@ -9,8 +9,8 @@
     "preview": "vite preview"
   },
   "devDependencies": {
-    "playwright": "^1.64.1",
-    "vite": "^8.3.5"
+    "playwright": "^1.66.1",
+    "vite": "^8.4.5"
   },
   "dependencies": {
     "mermaid": "^12.2.0"
